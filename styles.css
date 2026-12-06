@@ -782,6 +782,7 @@ body .closing-row .signup-embed iframe{height:570px}
 body .get-in-touch .btn{font-size:1.0625rem;padding:.85em 2.4em;letter-spacing:.1em}
 
 /* Direct-from-author purchase: framed so it stands apart from the Amazon buttons */
-.direct-buy{display:inline-block;margin-top:1.2rem;padding:.9rem 1rem;border:1px solid var(--ink,#1d1d1b);outline:1px solid var(--line,#ddd9cc);outline-offset:3px}
+.direct-buy{--pad:1rem;display:inline-block;box-sizing:border-box;max-width:calc(100% + 2 * (var(--pad) + 1px));margin:1.2rem 0 0 calc(-1 * (var(--pad) + 1px));padding:.9rem var(--pad);border:1px solid var(--ink,#1d1d1b);outline:1px solid var(--line,#ddd9cc);outline-offset:3px}
+@media (max-width:640px){.direct-buy{--pad:.6rem}}
 .direct-buy .btn{display:block;text-align:center}
 .direct-buy + .buy-options{margin-top:1.6rem}
