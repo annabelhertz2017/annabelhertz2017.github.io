@@ -786,3 +786,9 @@ body .get-in-touch .btn{font-size:1.0625rem;padding:.85em 2.4em;letter-spacing:.
 @media (max-width:640px){.direct-buy{--pad:.6rem}}
 .direct-buy .btn{display:block;text-align:center}
 .direct-buy + .buy-options{margin-top:1.6rem}
+
+/* Privacy link under the sign-up form */
+.signup-privacy{box-sizing:border-box;width:860px;max-width:100%;margin:1.1rem auto 0;padding-left:50%;text-align:center;font:400 .875rem var(--sans);color:var(--muted)}
+.signup-privacy a{color:var(--muted);text-underline-offset:3px}
+.signup-privacy a:hover{color:var(--ink)}
+@media (max-width:940px){.signup-privacy{padding-left:0}}
